@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Thabang Malele</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .services-section {
+      color: #fff;
+      padding: 80px 5% 50px;
+    }
+
+    .services-section h1 {
+      font-size: 48px;
+      margin-bottom: 30px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(20px);
+      padding: 20px;
+      border-radius: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card h2 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      color: #fff;
+    }
+
+    .service-card p {
+      font-size: 15px;
+      color: #ddd;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a href="index.html" class="logo">Portfolio.</a>
+      <nav class="navBar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <section class="services-section">
+      <h1>What I Offer</h1>
+      <div class="services-grid">
+        <div class="service-card">
+          <h2>Web Development</h2>
+          <p>Modern, responsive websites built using HTML, CSS, JavaScript. I can create personal sites, business pages, and more.</p>
+        </div>
+
+        <div class="service-card">
+          <h2>Mobile Apps</h2>
+          <p>Building native Android apps using Java and Android Studio — from concept to deployment on the Play Store.</p>
+        </div>
+
+        <div class="service-card">
+          <h2>UI/UX Design</h2>
+          <p>Designing smooth and user-friendly interfaces using Figma and front-end best practices.</p>
+        </div>
+
+        <div class="service-card">
+          <h2>Debugging & Optimization</h2>
+          <p>I fix bugs, optimize performance, and improve the reliability of existing systems or websites.</p>
+        </div>
+
+        <div class="service-card">
+          <h2>Version Control</h2>
+          <p>Using Git & GitHub to manage codebases, track changes, and collaborate efficiently with teams.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
